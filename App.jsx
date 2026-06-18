@@ -7,8 +7,8 @@ import {
 } from "recharts";
 
 // ── CONFIG — replace with your values ─────────────────────────────────────────
-const SUPABASE_URL  = "YOUR_SUPABASE_URL";
-const SUPABASE_ANON = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL  = "https://tosknvrmtlekmxbtvykv.supabase.co/";
+const SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRvc2tudnJtdGxla214YnR2eWt2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE1Nzk2NjUsImV4cCI6MjA5NzE1NTY2NX0.-RazaXfBwp3pHo0siRCGSMg3cyYMKckj6IAP_HVR4Rs";
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON);
 
 // ── DESIGN TOKENS ──────────────────────────────────────────────────────────────
